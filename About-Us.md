@@ -1,8 +1,12 @@
 Roles?: 
 Chief Executive Officer(CEO) - Vince 
+
 Chief Financial Officer(CFO)
+
 Chief Marketing Officer(CMO) - Devin
+
 Chief Operating Officer(COO)
+
 Chief Technology Officer(CTO) - Chan
 
 
