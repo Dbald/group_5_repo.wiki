@@ -1,1 +1,5 @@
-This is where the Cultural Policy goes.
+**A. Core Values**
+
+**B. Motivation**
+
+**C. Summary**
