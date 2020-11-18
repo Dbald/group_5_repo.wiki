@@ -20,6 +20,7 @@ Mr. Baldwin is a Computer Science student at California State University East Ba
 **Maxwell Wu**
 
 **E. Strategy**
+
 **OKR:**
 
 **-Increase percentage of usage and downloads of the app**
