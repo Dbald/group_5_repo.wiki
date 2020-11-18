@@ -21,7 +21,7 @@ Mr. Baldwin is a Computer Science student at California State University East Ba
 
 **E. Strategy**
 
-**OKR:**
+**OKRs:**
 
 **-Increase percentage of usage and downloads of the app**
 
