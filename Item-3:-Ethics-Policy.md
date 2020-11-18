@@ -1,8 +1,8 @@
 **Core Items**
 
-**Board**
+**Board Members**
 
-**-Mark Cuban**
+**Mark Cuban**
 
 
      Mark Cuban is an entrepreneur who has invested in various businesses, including tech startups. Two notable 
