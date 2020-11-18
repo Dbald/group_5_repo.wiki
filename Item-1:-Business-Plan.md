@@ -5,6 +5,7 @@
 **C. External Opportunities**
 
 **D. Teams**
+
 **Vincent Madamba** is the CEO of SaveMeASeat. He is in charge of the vision of SaveMeASeat as a whole, the assembling of a team that is fully dedicated to the same vision for this company, and the overall success of SaveMeASeat.
 Mr. Madamba is currently a Computer Science student at California State University, East Bay. He was a brief intern at Underwriters Laboratories learning how important the quality and safety of technology was and how to meet peak performance expectations. Vincent is dedicated to providing safe and high-quality apps and technology.
 
