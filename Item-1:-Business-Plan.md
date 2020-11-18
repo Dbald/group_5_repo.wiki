@@ -6,7 +6,7 @@
 
 **D. Teams**
 
-**E. Strategy **
+**E. Strategy**
 **OKR:**
 **-Increase percentage of usage and downloads of the app**
      Gain 5,000 new followers on Instagram and Twitter
