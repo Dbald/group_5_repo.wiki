@@ -21,6 +21,7 @@ Mr. Baldwin is a Computer Science student at California State University East Ba
 
 **E. Strategy**
 **OKR:**
+
 **-Increase percentage of usage and downloads of the app**
 
      -Gain 5,000 new followers on Instagram and Twitter
