@@ -2,19 +2,19 @@
 
 **Board Members:**
 
-**Mark Cuban**
+**Rob Anderson**
 
+     Rob Anderson is the Chief Technology Officer (CTO) at Skyhook, a pioneer in location technology and intelligence. Rob is at the head of a team 
+     developing Skyhook's technology, working with different customers and partners in order to develop new wireless location solutions. He has a 
+     25-year track record of innovation and success in the telecommunications field. With his proven expertise and experience in this field, he is able 
+     to assist in progressing the future of telecommunication technology. Rob holds both a Bachelor of Science and Masters of Science Degree in 
+     Electrical Engineering from Purdue University. 
 
-     Mark Cuban is an entrepreneur who has invested in various businesses, including tech startups. Two notable 
-     investments of his are tech giants Amazon and Netflix. Cuban's success in the stock market started after 
-     he invested in the startups 'MicroSolutions', which was initially a system integrator and software reseller, 
-     and *Broadcast.com*, which was an Internet radio company that was later bought by Yahoo. He is now known 
-     as one of the sharks on the TV series 'Shark Tank' and owner of 'The Dallas Mavericks'.
-
-     The reason we want Mark Cuban to be apart of the SaveMySeat Board is because he understands how tech businesses
-     work and how to properly fund them. Cuban's insight in all decisions made for the company will be helpful and
-     progress the business forward. His contributions will help the company grow, especially with his connections 
-     with his other companies, we'll be able to reach heights we could only imagine. 
+     Rob will be a great asset to have with SaveMySeat, with his proven experience with location technology, he will be able to make a positive impact 
+     in our goals of this company. The whole idea behind our company goal is to be able to accurately survey a individuals surrounding area and provide
+     suggestions as to what they are looking for, we believe that Rob is that guy to push this idea into a reality. Together with the rest of our team,
+     the sky seems to be the limit for us to push the boundaries of wireless location technology.
+ 
 
 
 
