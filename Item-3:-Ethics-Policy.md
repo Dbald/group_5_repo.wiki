@@ -1,6 +1,6 @@
 **Core Items**
 
-**Board Members**
+**Board Members:**
 
 **Mark Cuban**
 
