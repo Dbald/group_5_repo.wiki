@@ -1,6 +1,18 @@
+***
 **Core Items**
 
+
+BUILD FOR DURABILITY:
+
+Our teams behave with integrity and fairness and reflect on putting ourselves in others' shoes. We want something worth making to be produced that will survive the test of time. We achieve this by concentrating constantly on the quality of our company, developing high-quality programs, and preparing on a long-term basis. 
+ 
+TRANSPARENCY AND CONTROL:
+
+We're anchored and guided by humility and determination. We realize that location information is some of the most sensitive data out there. That is why customers have to be in charge. We believe that smartphone applications that wish to gather location information need to seek approval in plain English from users, and that authorization should not be buried under terms and conditions that only a few people understand. ⠀
+
+***
 **Board Members:**
+
 
 **Rob Anderson**
 
