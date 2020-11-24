@@ -15,7 +15,9 @@ Mr. Saeteurn is a Computer Science student at California State University East B
 **Devin Baldwin** serves as CMO For SaveMeASeat. His duty as the CMO is to make sure that the marketing of SaveMeASeat continues to build and expand aspects of media and advertisement.
 Mr. Baldwin is a Computer Science student at California State University East Bay. He has over 5 years experience working in content creation and media. Utilizing his background in CS to innovate within the field of marketing.
 
-**Shalom Rustom**
+**Shalom Rustom** serves as CFO For SaveMeASeat. Her duty as the CFO is to manage the financial actions and performance of SaveMeASeat including budgeting, forecasting, and negotiations. 
+Ms. Rustom is a Computer Science student at California State University East Bay. She has had experience interning as a Finiancial Analyst, gaining experience in technology, media, and telecom. 
+
 
 **Maxwell Wu**
 
