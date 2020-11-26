@@ -56,9 +56,19 @@ Ms. Rustom is a Computer Science student at California State University East Bay
 
 **-Develop a premium version of the app itself**
 
-     -Add 5 new features to the app that are only available on the premium version of the app
+     -Add 3 new features to the app that are only available on the premium version of the app
+
+          1) Be able to place orders through the SaveMeASeat app
+          
+          2) The user would be eligible for exclusive deals ONLY done through the app
+
+          3) Gain points to gain even better deals (from participating locations)
 
      -Increase app functionality by 25%
+
+          - Make the GUI a lot easier to use
+          
+          - Make app design sleeker
 
 **-How will we be different from other companies similar to ours:**
 
@@ -71,6 +81,19 @@ Ms. Rustom is a Computer Science student at California State University East Bay
      -The application will also provide suggestions and reviews for nearby establishments. These suggestions
       will alert you as you are moving, as you move from place to place, the app will keep track of your
       location and update as you go based on your surroundings
+
+** Potential Competition**
+
+     There are applications that are similar to what we are trying to develop here at SaveMeASeat. Most notably,
+     the app _Croissant_ is one of our closest competitors because we both use iBeacon technology, developed 
+     by Apple, in order to determine the surroundings around the user. _Croissant_ is an application that 
+     allows people to reserve available seats in a coffee shop and place an order at locations that have 
+     iBeacon technology installed on its premises. 
+     
+     As small startups, we both have similar goals in mind. Striving to make everyday live a little easier and to 
+     make lines almost obsolete. The SaveMeASeat app is going to be able to do what _Croissant_ does, plus more. 
+     You're not going to be withheld to just saving time at coffee shops, but also at restaurants and movie theaters.
+      
 
 
 **F. Slogan**
