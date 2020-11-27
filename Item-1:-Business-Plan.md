@@ -15,10 +15,11 @@ How can we make it different from other companies similar to ours?
 
 **C. External Opportunities**
 
-     Our platform can be used for a variety of different things, we will initially look to collaborating with food delivery companies such as 
-     Uber Eats, Grubhub, and DoorDash. This will allow for quick and easy delivery from our app, straight to your door. We're also interested 
-     in companies where our iBeacon technology would be installed, we do plan to incorporate exclusive deals from those companies that would
-     only be available to those who purchase the premium version of our app. This will allow for sponsorship from those popular companies, which
+     Our platform can be used for a variety of different things, we will initially look to collaborating with food 
+     delivery companies such as Uber Eats, Grubhub, and DoorDash. This will allow for quick and easy delivery from 
+     our app, straight to your door. We're also interested in companies where our iBeacon technology would be 
+     installed, we do plan to incorporate exclusive deals from those companies that would only be available to those 
+     who purchase the premium version of our app. This will allow for sponsorship from those popular companies, which
      in turn will help us gain more recognition across the country.
 
 **D. Board Member Biography**
