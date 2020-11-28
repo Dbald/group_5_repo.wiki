@@ -12,7 +12,9 @@ Our company values the excitement of creating a new valuable experience in our w
 
 **C. Summary**
 
-Our cultural summary is
-1. 4
-2. g
-3. y
+Our company's culture summary is
+1. Excitement
+2. Dedication
+3. Understanding through communication
+4. Quality over quantity
+
