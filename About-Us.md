@@ -25,6 +25,5 @@ Mr. Baldwin is a Computer Science student at California State University East Ba
 **Shalom Rustom** serves as CFO For SaveMySeat. Her duty as the CFO is to manage the financial actions and performance of SaveMySeat including budgeting, forecasting, and negotiations. 
 Ms. Rustom is a Computer Science student at California State University East Bay. She has had experience interning as a Finiancial Analyst, gaining experience in technology, media, and telecom. 
 
-**Maxwell Wu** is the COO for SaveMySeat. 
-
+**Maxwell Wu** is the COO for SaveMySeat. He oversees the lower general operations of SaveMySeat in order to reach the company's production goals. Mr. Wu currently studies Computer Science at California State University East Bay. His ability to understand  the inner workings and the big picture of the company allows him to guide others in completing SaveMySeat's goals.
 
