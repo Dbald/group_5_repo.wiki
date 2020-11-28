@@ -3,7 +3,7 @@
 **B. Long-Term Vision Statement**
 
 The goal of this application is to have a safe and ethical place for people to find seat availability in restaurants, coffee shops, fast food places, etc. This idea was inspired by the popular app called Snapchat. There is a map function on the app where, if you give it permission, you can see where your friends are in real-time. Using the concept, my team decided to work on an app for personal seating service. The purpose of this app is to save customers the hassle of being disappointed by a full house and also allow them to reserve seats themselves to save not only their time but also the staff's time.
-These 3 key questions listed below guided SaveMeASeat's choices. These questions were essential to serve as touchstones to direct our company's efforts:
+These 3 key questions listed below guided SaveMySeat's choices. These questions were essential to serve as touchstones to direct our company's efforts:
 
 Why should we trust this startup?
 
@@ -24,20 +24,19 @@ How can we make it different from other companies similar to ours?
 
 **D. Board Member Biography**
 
-**Vincent Madamba** is the CEO of SaveMeASeat. He is in charge of the vision of SaveMeASeat as a whole, the assembling of a team that is fully dedicated to the same vision for this company, and the overall success of SaveMeASeat.
+**Vincent Madamba** is the CEO of SaveMySeat. He is in charge of the vision of SaveMySeat as a whole, the assembling of a team that is fully dedicated to the same vision for this company, and the overall success of SaveMySeat.
 Mr. Madamba is currently a Computer Science student at California State University, East Bay. He was a brief intern at Underwriters Laboratories learning how important the quality and safety of technology was and how to meet peak performance expectations. Vincent is dedicated to providing safe and high-quality apps and technology.
 
-**Chan Saeteurn** serves as CTO For SaveMeASeat. His duty as the CTO will be making sure the development of SaveMeASeat continues to build and expand into real world use.
+**Chan Saeteurn** serves as CTO For SaveMySeat. His duty as the CTO will be making sure the development of SaveMySeat continues to build and expand into real world use.
 Mr. Saeteurn is a Computer Science student at California State University East Bay. He has 7 years experience working in the Fin-tech industry driving the force of quality in software banking applications. 
 
-**Devin Baldwin** serves as CMO For SaveMeASeat. His duty as the CMO is to make sure that the marketing of SaveMeASeat continues to build and expand aspects of media and advertisement.
+**Devin Baldwin** serves as CMO For SaveMySeat. His duty as the CMO is to make sure that the marketing of SaveMySeat continues to build and expand aspects of media and advertisement.
 Mr. Baldwin is a Computer Science student at California State University East Bay. He has over 5 years experience working in content creation and media. Utilizing his background in CS to innovate within the field of marketing.
 
-**Shalom Rustom** serves as CFO For SaveMeASeat. Her duty as the CFO is to manage the financial actions and performance of SaveMeASeat including budgeting, forecasting, and negotiations. 
+**Shalom Rustom** serves as CFO For SaveMySeat. Her duty as the CFO is to manage the financial actions and performance of SaveMySeat including budgeting, forecasting, and negotiations. 
 Ms. Rustom is a Computer Science student at California State University East Bay. She has had experience interning as a Finiancial Analyst, gaining experience in technology, media, and telecom. 
 
-
-**Maxwell Wu** 
+**Maxwell Wu** is the COO for SaveMySeat. He oversees the lower general operations of SaveMySeat in order to reach the company's production and vision goals. Mr. Wu currently studies Computer Science at California State University East Bay. His ability to understand the inner workings and big picture of the company allows him to efficiently guide others in completing SaveMySeat's goals. He provides the direction in which the company can work as one entity in order to effectively function.
 
 **E. Strategy**
 
@@ -65,7 +64,7 @@ Ms. Rustom is a Computer Science student at California State University East Bay
 
      -Add 3 new features to the app that are only available on the premium version of the app
 
-          1) Be able to place orders through the SaveMeASeat app
+          1) Be able to place orders through the SaveMySeat app
           
           2) The user would be eligible for exclusive deals ONLY done through the app
 
@@ -91,14 +90,14 @@ Ms. Rustom is a Computer Science student at California State University East Bay
 
 **Potential Competition**         
 
-     There are applications that are similar to what we are trying to develop here at SaveMeASeat. Most notably,
+     There are applications that are similar to what we are trying to develop here at SaveMySeat. Most notably,
      the app _Croissant_ is one of our closest competitors because we both use iBeacon technology, developed 
      by Apple, in order to determine the surroundings around the user. _Croissant_ is an application that 
      allows people to reserve available seats in a coffee shop and place an order at locations that have 
      iBeacon technology installed on its premises. 
      
      As small startups, we both have similar goals in mind. Striving to make everyday live a little easier and to 
-     make lines almost obsolete. The SaveMeASeat app is going to be able to do what _Croissant_ does, plus more. 
+     make lines almost obsolete. The SaveMySeat app is going to be able to do what _Croissant_ does, plus more. 
      You're not going to be withheld to just saving time at coffee shops, but also at restaurants and movie theaters.
       
 
