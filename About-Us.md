@@ -6,7 +6,7 @@ Chief Financial Officer(CFO) - Shalom
 
 Chief Marketing Officer(CMO) - Devin
 
-Chief Operating Officer(COO)
+Chief Operating Officer(COO) - Maxwell
 
 Chief Technology Officer(CTO) - Chan
 
@@ -25,6 +25,6 @@ Mr. Baldwin is a Computer Science student at California State University East Ba
 **Shalom Rustom** serves as CFO For SaveMeASeat. Her duty as the CFO is to manage the financial actions and performance of SaveMeASeat including budgeting, forecasting, and negotiations. 
 Ms. Rustom is a Computer Science student at California State University East Bay. She has had experience interning as a Finiancial Analyst, gaining experience in technology, media, and telecom. 
 
-
+**Maxwell Wu** is the COO for SaveMe
 
 
