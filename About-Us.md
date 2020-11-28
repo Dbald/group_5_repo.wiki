@@ -1,14 +1,4 @@
-Roles: 
-
-Chief Executive Officer(CEO) - Vince 
-
-Chief Financial Officer(CFO) - Shalom
-
-Chief Marketing Officer(CMO) - Devin
-
-Chief Operating Officer(COO) - Maxwell
-
-Chief Technology Officer(CTO) - Chan
+# Our Company
 
 
 # Board Member Biography
