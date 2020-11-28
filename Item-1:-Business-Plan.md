@@ -89,10 +89,10 @@ Ms. Rustom is a Computer Science student at California State University East Bay
       will alert you as you are moving, as you move from place to place, the app will keep track of your
       location and update as you go based on your surroundings
 
-** Potential Competition**
+**Potential Competition**         
 
      There are applications that are similar to what we are trying to develop here at SaveMeASeat. Most notably,
-     the app _Croissant_ is one of our closest competitors because we both use iBeacon technology, developed 
+     the app __Croissant__ is one of our closest competitors because we both use iBeacon technology, developed 
      by Apple, in order to determine the surroundings around the user. _Croissant_ is an application that 
      allows people to reserve available seats in a coffee shop and place an order at locations that have 
      iBeacon technology installed on its premises. 
