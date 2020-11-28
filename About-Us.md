@@ -1,6 +1,6 @@
 # Our Company
 
-**SaveMySeat** is an app-based service that helps its users reserve seats in their favorite restuarant
+**SaveMySeat** is an app-based service that helps its users reserve seats in their favorite restaurant
 
 # Board Member Biography
 
