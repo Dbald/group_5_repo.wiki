@@ -37,7 +37,7 @@ Mr. Baldwin is a Computer Science student at California State University East Ba
 Ms. Rustom is a Computer Science student at California State University East Bay. She has had experience interning as a Finiancial Analyst, gaining experience in technology, media, and telecom. 
 
 
-**Maxwell Wu**
+**Maxwell Wu** 
 
 **E. Strategy**
 
