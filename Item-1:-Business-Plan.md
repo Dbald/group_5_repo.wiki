@@ -5,11 +5,11 @@
 The goal of this application is to have a safe and ethical place for people to find seat availability in restaurants, coffee shops, fast food places, etc. This idea was inspired by the popular app called Snapchat. There is a map function on the app where, if you give it permission, you can see where your friends are in real-time. Using the concept, my team decided to work on an app for personal seating service. The purpose of this app is to save customers the hassle of being disappointed by a full house and also allow them to reserve seats themselves to save not only their time but also the staff's time.
 These 3 key questions listed below guided SaveMySeat's choices. These questions were essential to serve as touchstones to direct our company's efforts:
 
-Why should we trust this startup?
+1. Why should we trust this startup?
 
-How will this startup continue to grow?
+2. How will this startup continue to grow?
 
-How can we make it different from other companies similar to ours?
+3. How can we make it different from other companies similar to ours?
 
 
 
