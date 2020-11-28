@@ -6,7 +6,9 @@ SaveMySeat seeks to enrich its users' experience in reserving seats for their fa
 
 
 **B. Motivation**
-Our company promotes the 
+
+Our company values the excitement of creating a new valuable experience in our workers. We love the 
+
 
 **C. Summary**
 
