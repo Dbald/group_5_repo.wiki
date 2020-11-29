@@ -30,8 +30,8 @@
 **-Develop a premium version of the app itself**
 
      A control and experimental group will be formed. The control group will have the standard version of the 
-     SaveMeASeat app installed on their phones and the experimental group will have the premium version of the 
-     SaveMeASeat app installed on their phones. Each group will use their respective apps for 2 months, at the 
+     SaveMySeat app installed on their phones and the experimental group will have the premium version of the 
+     SaveMySeat app installed on their phones. Each group will use their respective apps for 2 months, at the 
      end of the two months, the 2 groups will give their honest evaluation of their apps. Their constructive 
      criticism will be noted by our development team and improvements will be made. 
 
