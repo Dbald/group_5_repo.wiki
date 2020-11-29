@@ -103,7 +103,8 @@ Ms. Rustom is a Computer Science student at California State University East Bay
 
      Here's a link about 'Croissant': 
 
-     https://techcrunch.com/2015/05/03/croissant-lets-you-reserve-a-seat-at-a-co-working-space-or-coffee-shop-using-ibeacons/
+     https://techcrunch.com/2015/05/03/croissant-lets-you-reserve-a-seat-at-a-co-working-space-or-coffee-shop-using-
+     ibeacons/
       
 
 
