@@ -100,6 +100,10 @@ Ms. Rustom is a Computer Science student at California State University East Bay
      As small startups, we both have similar goals in mind. Striving to make everyday live a little easier and to 
      make lines almost obsolete. The SaveMySeat app is going to be able to do what 'Croissant' does, plus more. 
      You're not going to be withheld to just saving time at coffee shops, but also at restaurants and movie theaters.
+
+     Here's a link about 'Croissant': 
+
+     https://techcrunch.com/2015/05/03/croissant-lets-you-reserve-a-seat-at-a-co-working-space-or-coffee-shop-using-ibeacons/
       
 
 
