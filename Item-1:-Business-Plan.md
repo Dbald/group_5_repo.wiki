@@ -2,8 +2,13 @@
 
 **B. Long-Term Vision Statement**
 
-The goal of this application is to have a safe and ethical place for people to find seat availability in restaurants, coffee shops, fast food places, etc. This idea was inspired by the popular app called Snapchat. There is a map function on the app where, if you give it permission, you can see where your friends are in real-time. Using the concept, my team decided to work on an app for personal seating service. The purpose of this app is to save customers the hassle of being disappointed by a full house and also allow them to reserve seats themselves to save not only their time but also the staff's time.
-These 3 key questions listed below guided SaveMySeat's choices. These questions were essential to serve as touchstones to direct our company's efforts:
+The goal of this application is to have a safe and ethical place for people to find seat availability in restaurants, coffee shops, fast food 
+places, etc. This idea was inspired by the popular app called Snapchat. There is a map function on the app where, if you give it permission, you can 
+see where your friends are in real-time. Using the concept, my team decided to work on an app for personal seating service. The purpose of this app 
+is to save customers the hassle of being disappointed by a full house and also allow them to reserve seats themselves to save not only their time 
+but also the staff's time.
+These 3 key questions listed below guided SaveMySeat's choices. These questions were essential to serve as touchstones to direct our company's 
+efforts:
 
 1. Why should we trust this startup?
 
@@ -15,12 +20,12 @@ These 3 key questions listed below guided SaveMySeat's choices. These questions 
 
 **C. External Opportunities**
 
-     Our platform can be used for a variety of different things, we will initially look to collaborating with food 
-     delivery companies such as Uber Eats, Grubhub, and DoorDash. This will allow for quick and easy delivery from 
-     our app, straight to your door. We're also interested in companies where our iBeacon technology would be 
-     installed, we do plan to incorporate exclusive deals from those companies that would only be available to those 
-     who purchase the premium version of our app. This will allow for sponsorship from those popular companies, which
-     in turn will help us gain more recognition across the country.
+Our platform can be used for a variety of different things, we will initially look to collaborating with food 
+delivery companies such as Uber Eats, Grubhub, and DoorDash. This will allow for quick and easy delivery from 
+our app, straight to your door. We're also interested in companies where our iBeacon technology would be 
+installed, we do plan to incorporate exclusive deals from those companies that would only be available to those 
+who purchase the premium version of our app. This will allow for sponsorship from those popular companies, which
+in turn will help us gain more recognition across the country.
 
 **D. Board Member Biography**
 
@@ -78,32 +83,26 @@ Ms. Rustom is a Computer Science student at California State University East Bay
 
 **-How will we be different from other companies similar to ours:**
 
-     -We will be the first company to handle coffee shops, libraries, restaurants, fast food places, and movie 
-     theaters all into one application
-     
-     -Many of the competitors only dedicate to one of these establishments (meaning that there are apps that 
-      are solely only dedicated to coffee shops, restaurants, etc...)
-     
-     -The application will also provide suggestions and reviews for nearby establishments. These suggestions
-      will alert you as you are moving, as you move from place to place, the app will keep track of your
-      location and update as you go based on your surroundings
+We will be the first company to handle coffee shops, libraries, restaurants, fast food places, and movie 
+theaters all into one application. Many of the competitors only dedicate to one of these establishments (meaning that there are apps that 
+are solely only dedicated to coffee shops, restaurants, etc...). The application will also provide suggestions and reviews for nearby establishments. These suggestions will alert you as you are moving, as you move from place to place, the app will keep track of your
+location and update as you go based on your surroundings.
 
 **Potential Competition**         
 
-     There are applications that are similar to what we are trying to develop here at SaveMySeat. Most notably,
-     the app 'Croissant' is one of our closest competitors because we both use iBeacon technology, developed 
-     by Apple, in order to determine the surroundings around the user. 'Croissant' is an application that 
-     allows people to reserve available seats in a coffee shop and place an order at locations that have 
-     iBeacon technology installed on its premises. 
+There are applications that are similar to what we are trying to develop here at SaveMySeat. Most notably,
+the app 'Croissant' is one of our closest competitors because we both use iBeacon technology, developed 
+by Apple, in order to determine the surroundings around the user. 'Croissant' is an application that 
+allows people to reserve available seats in a coffee shop and place an order at locations that have 
+iBeacon technology installed on its premises. 
      
-     As small startups, we both have similar goals in mind. Striving to make everyday live a little easier and to 
-     make lines almost obsolete. The SaveMySeat app is going to be able to do what 'Croissant' does, plus more. 
-     You're not going to be withheld to just saving time at coffee shops, but also at restaurants and movie theaters.
+As small startups, we both have similar goals in mind. Striving to make everyday live a little easier and to 
+make lines almost obsolete. The SaveMySeat app is going to be able to do what 'Croissant' does, plus more. 
+You're not going to be withheld to just saving time at coffee shops, but also at restaurants and movie theaters.
 
-     Here's a link about 'Croissant': 
+[Here's a link about 'Croissant'](https://techcrunch.com/2015/05/03/croissant-lets-you-reserve-a-seat-at-a-co-working-space-or-coffee-shop-using-ibeacons/) 
 
-     https://techcrunch.com/2015/05/03/croissant-lets-you-reserve-a-seat-at-a-co-working-space-or-coffee-shop-using-
-     ibeacons/
+     
       
 
 
