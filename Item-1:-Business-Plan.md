@@ -1,5 +1,4 @@
-**A. SaveMySeat** is an app-based service that helps its users reserve seats in their favorite restaurants, coffee shops, movie theaters, 
-and many more.
+**A. Company Name:** SaveMySeat 
 
 **B. Long-Term Vision Statement**
 
