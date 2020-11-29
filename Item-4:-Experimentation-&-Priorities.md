@@ -2,7 +2,7 @@
 
 **-Increase percentage of usage and downloads of the app**
 
-     A prototype of the app will be developed and be compatible with 10 of the most common coffee shops, 
+     A prototype of the app will be developed and be compatible with 10 of the most popular coffee shops, 
      libraries, restaurants, fast food places, and movie theaters in the U.S. In its early release, the 
      app will be fully functional, this means it will be able to check places you may want to go to
      for available seating. The prototype in itself will cost around $100,000 to develop, this includes
