@@ -30,5 +30,10 @@ to be the limit for us to push the boundaries of wireless location technology.
 
 Garret Camp 
 Camp is a cofounder of Uber and Uber Eats 
+
+**[Valerian Vincent](https://www.linkedin.com/in/valerianvincent/)** is the Global Director, Finance & Operations at OpenTable, Provider of online restaurant-reservation services. 
+
+
+
       
 
