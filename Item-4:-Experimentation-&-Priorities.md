@@ -40,5 +40,5 @@
 
      Our highest priority is increasing our usage and download percentage. Without the advertisements and exposure
      to everyone, our company may never leave the ground, thus preventing us from expanding and achieving our goals. 
-     This experiment for this goal is essentially the foundation of our company, having this experiment be a success will
-     be a huge achievement and set us up for future endeavors.
+     This experiment for this goal is essentially the foundation of our company, having this experiment be a success 
+     will be a huge achievement and set us up for future endeavors.
