@@ -1,7 +1,7 @@
 
 **A. Core Values**
 
-SaveMySeat seeks to enrich its users' experience in reserving seats for their favorite services. We want to be remembered as a company that created new, exciting memories for our users through our product. To create this immersive environment we used our core values of 1, 2, 3 as a guide. 1, 2, 3
+SaveMySeat seeks to enrich its users' experience in reserving seats for their favorite services. We want to be remembered as a company that created new, exciting memories for our users through our product. To create this immersive environment we used our core values of **Communication, Quality First, and Innovation**  as a guide. **Communication** is vital for our company to connect with its users and to also connect our users to their destinations. Putting **Quality First** is needed to establish trust with our customers to guarantee them a reliable, working product. Having **Innovation** as a core value assists SaveMySeat to always look to evolve its service when possible to continue growing as a company.
 
 
 **B. Motivation**
