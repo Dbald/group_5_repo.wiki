@@ -29,7 +29,15 @@ to be the limit for us to push the boundaries of wireless location technology.
  
 
 Garret Camp 
-Camp is a cofounder of Uber and Uber Eats 
+
+Camp is known mainly for cofounding the very popular app Uber and Uber Eats. He has also co-founded another tech startup
+StumbleUpon that was used as a web content discovery platform. Recently, he formed Expa, a company that helps to build other new startup
+companies. 
+
+Garret Camp's expertise will be very helpful in our tech startup in where we used our own app-based service.
+His experience in developing a popular app that is very user friendly and connects many people together is something
+SaveMySeat would value. His knowledge about how to successfully run startups would also benefit our tech startup.
+
 
 **[Valerian Vincent](https://www.linkedin.com/in/valerianvincent/)** is the Global Director, Finance & Operations at OpenTable, Provider of online restaurant-reservation services. 
 
