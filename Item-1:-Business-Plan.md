@@ -117,3 +117,5 @@ You're not going to be withheld to just saving time at coffee shops, but also at
 
 
 **F. Slogan**
+
+We Serve To Help You Reserve
