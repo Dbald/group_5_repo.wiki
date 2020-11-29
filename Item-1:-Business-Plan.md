@@ -92,13 +92,13 @@ Ms. Rustom is a Computer Science student at California State University East Bay
 **Potential Competition**         
 
      There are applications that are similar to what we are trying to develop here at SaveMySeat. Most notably,
-     the app _Croissant_ is one of our closest competitors because we both use iBeacon technology, developed 
-     by Apple, in order to determine the surroundings around the user. _Croissant_ is an application that 
+     the app 'Croissant' is one of our closest competitors because we both use iBeacon technology, developed 
+     by Apple, in order to determine the surroundings around the user. 'Croissant' is an application that 
      allows people to reserve available seats in a coffee shop and place an order at locations that have 
      iBeacon technology installed on its premises. 
      
      As small startups, we both have similar goals in mind. Striving to make everyday live a little easier and to 
-     make lines almost obsolete. The SaveMySeat app is going to be able to do what _Croissant_ does, plus more. 
+     make lines almost obsolete. The SaveMySeat app is going to be able to do what 'Croissant' does, plus more. 
      You're not going to be withheld to just saving time at coffee shops, but also at restaurants and movie theaters.
       
 
