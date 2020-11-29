@@ -4,13 +4,13 @@
 
 # Board Members
 
-**Vincent Madamba** is the Chief Executive Officer of SaveMySeat. 
+**Vincent Madamba** is the Chief Executive Officer (CEO) of SaveMySeat. 
 
-**Chan Saeteurn** serves as Chief Technology Officer of SaveMySeat.
+**Chan Saeteurn** serves as Chief Technology Officer (CTO) of SaveMySeat.
 
-**Devin Baldwin** serves as Chief Management Officer for SaveMySeat.
+**Devin Baldwin** serves as Chief Management Officer (CMO) for SaveMySeat.
 
-**Shalom Rustom** serves as Chief Financial Officer for SaveMySeat.
+**Shalom Rustom** serves as Chief Financial Officer (CFO) for SaveMySeat.
 
-**Maxwell Wu** is the Chief Operating Officer for SaveMySeat.
+**Maxwell Wu** is the Chief Operating Officer (COO) for SaveMySeat.
 
