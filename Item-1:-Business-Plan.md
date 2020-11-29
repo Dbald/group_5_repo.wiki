@@ -59,7 +59,7 @@ Ms. Rustom is a Computer Science student at California State University East Bay
 
 **OKRs:**
 
-**-Increase percentage of usage and downloads of the app**
+**Increase percentage of usage and downloads of the app**
 
      -Gain 5,000 new followers on Instagram and Twitter
 
@@ -69,7 +69,7 @@ Ms. Rustom is a Computer Science student at California State University East Bay
 
      -Reach the top 5 most downloaded apps on the App Store
 
-**-Expand Internationally**
+**Expand Internationally**
 
      -Expand to 5 different countries
 
@@ -77,7 +77,7 @@ Ms. Rustom is a Computer Science student at California State University East Bay
 
      -Partner with 2 popular companies in each country that we expand into
 
-**-Develop a premium version of the app itself**
+**Develop a premium version of the app itself**
 
      -Add 3 new features to the app that are only available on the premium version of the app
 
