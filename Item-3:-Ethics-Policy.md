@@ -28,7 +28,7 @@ believe that Rob is that guy to push this idea into a reality. Together with the
 to be the limit for us to push the boundaries of wireless location technology.
  
 
-
-
+Garret Camp 
+Camp is a cofounder of Uber and Uber Eats 
       
 
