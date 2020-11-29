@@ -14,7 +14,7 @@ We're anchored and guided by humility and determination. We realize that locatio
 **Board Members**
 
 
-**Rob Anderson** is the Chief Technology Officer (CTO) at Skyhook, a pioneer in location technology and intelligence. 
+**[Rob Anderson](https://www.linkedin.com/in/rob-anderson-64a0411/)** is the Chief Technology Officer (CTO) at Skyhook, a pioneer in location technology and intelligence. 
 Rob is at the head of a team developing Skyhook's technology, working with different customers and partners in 
 order to develop new wireless location solutions. He has a 25-year track record of innovation and success in the 
 telecommunications field. With his proven expertise and experience in this field, he is able to assist in 
