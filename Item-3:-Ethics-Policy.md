@@ -27,14 +27,9 @@ to accurately survey a individuals surrounding area and provide suggestions as t
 believe that Rob is that guy to push this idea into a reality. Together with the rest of our team, the sky seems 
 to be the limit for us to push the boundaries of wireless location technology.
  
+**[Garrett Camp](https://www.linkedin.com/in/garrettcamp)** is known mainly for cofounding the very popular app Uber and Uber Eats. He has also co-founded another tech startup StumbleUpon that was used as a web content discovery platform. Recently, he formed Expa, a company that helps to build other new startup companies. 
 
-Garret Camp 
-
-Camp is known mainly for cofounding the very popular app Uber and Uber Eats. He has also co-founded another tech startup
-StumbleUpon that was used as a web content discovery platform. Recently, he formed Expa, a company that helps to build other new startup
-companies. 
-
-Garret Camp's expertise will be very helpful in our tech startup in where we used our own app-based service. Uber Eats is similar
+Garrett Camp's expertise will be very helpful in our tech startup in where we used our own app-based service. Uber Eats is similar
 to the type of technology we would utilize in our app. His experience in developing a popular app that is very user friendly and connects many people together is something SaveMySeat would value. His knowledge about how to successfully run startups would also benefit our tech startup and why we chose him as a board member.
 
 
