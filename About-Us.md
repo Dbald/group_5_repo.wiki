@@ -8,7 +8,7 @@
 
 **Chan Saeteurn** serves as Chief Technology Officer (CTO) of SaveMySeat.
 
-![Devin](https://drive.google.com/file/d/1rjZlSnPBISEhwlAr9yuYueRW-3S6bRQQ/view?usp=sharing)
+![Devin](https://drive.google.com/file/d/1rjZlSnPBISEhwlAr9yuYueRW-3S6bRQQ)
 **Devin Baldwin** serves as Chief Management Officer (CMO) for SaveMySeat.
 
 **Shalom Rustom** serves as Chief Financial Officer (CFO) for SaveMySeat.
