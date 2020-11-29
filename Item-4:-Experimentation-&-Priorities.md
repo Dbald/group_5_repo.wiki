@@ -1,6 +1,6 @@
 **A. Experimentation**
 
-**-Increase percentage of usage and downloads of the app**
+**Increase percentage of usage and downloads of the app**
 
      A prototype of the app will be developed and be compatible with 10 of the most popular coffee shops, 
      libraries, restaurants, fast food places, and movie theaters in the U.S. In its early release, the 
@@ -12,7 +12,7 @@
      the number of times the app has been downloaded. These advertisements will show how easy it is to
      use our app and how handy it can be when you have a busy schedule ahead of you. 
 
-**-Expand Internationally**
+**Expand Internationally**
 
      The main concern of using iBeacon technology is the short range it has, to fix this, we're going to
      be integrating Wi-Fi to our beacons. This will allow for a stronger and longer range for our beacons 
@@ -27,7 +27,7 @@
      app allows for small short cuts in their day. 
      
      
-**-Develop a premium version of the app itself**
+**Develop a premium version of the app itself**
 
      A control and experimental group will be formed. The control group will have the standard version of the 
      SaveMySeat app installed on their phones and the experimental group will have the premium version of the 
