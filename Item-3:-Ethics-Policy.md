@@ -11,7 +11,7 @@ TRANSPARENCY AND CONTROL:
 We're anchored and guided by humility and determination. We realize that location information is some of the most sensitive data out there. That is why customers have to be in charge. We believe that smartphone applications that wish to gather location information need to seek approval in plain English from users, and that authorization should not be buried under terms and conditions that only a few people understand. ⠀
 
 ***
-**Board Members:**
+**Board Members**
 
 
 **Rob Anderson** is the Chief Technology Officer (CTO) at Skyhook, a pioneer in location technology and intelligence. 
