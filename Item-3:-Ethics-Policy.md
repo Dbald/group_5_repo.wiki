@@ -34,9 +34,8 @@ Camp is known mainly for cofounding the very popular app Uber and Uber Eats. He 
 StumbleUpon that was used as a web content discovery platform. Recently, he formed Expa, a company that helps to build other new startup
 companies. 
 
-Garret Camp's expertise will be very helpful in our tech startup in where we used our own app-based service.
-His experience in developing a popular app that is very user friendly and connects many people together is something
-SaveMySeat would value. His knowledge about how to successfully run startups would also benefit our tech startup.
+Garret Camp's expertise will be very helpful in our tech startup in where we used our own app-based service. Uber Eats is similar
+to the type of technology we would utilize in our app. His experience in developing a popular app that is very user friendly and connects many people together is something SaveMySeat would value. His knowledge about how to successfully run startups would also benefit our tech startup and why we chose him as a board member.
 
 
 **[Valerian Vincent](https://www.linkedin.com/in/valerianvincent/)** is the Global Director, Finance & Operations at OpenTable, Provider of online restaurant-reservation services. 
