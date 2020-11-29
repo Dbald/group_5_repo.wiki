@@ -81,7 +81,7 @@ Ms. Rustom is a Computer Science student at California State University East Bay
           
           - Make app design sleeker
 
-**-How will we be different from other companies similar to ours:**
+**How will we be different from other companies similar to ours:**
 
 We will be the first company to handle coffee shops, libraries, restaurants, fast food places, and movie 
 theaters all into one application. Many of the competitors only dedicate to one of these establishments (meaning that there are apps that 
@@ -100,7 +100,7 @@ As small startups, we both have similar goals in mind. Striving to make everyday
 make lines almost obsolete. The SaveMySeat app is going to be able to do what 'Croissant' does, plus more. 
 You're not going to be withheld to just saving time at coffee shops, but also at restaurants and movie theaters.
 
-[Here's a link about 'Croissant'](https://techcrunch.com/2015/05/03/croissant-lets-you-reserve-a-seat-at-a-co-working-space-or-coffee-shop-using-ibeacons/) 
+[Here's a link about _Croissant_](https://techcrunch.com/2015/05/03/croissant-lets-you-reserve-a-seat-at-a-co-working-space-or-coffee-shop-using-ibeacons/) 
 
      
       
