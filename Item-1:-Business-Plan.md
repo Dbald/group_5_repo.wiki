@@ -41,6 +41,8 @@ Mr. Madamba is currently a Computer Science student at California State Universi
 **Chan Saeteurn** serves as CTO For SaveMySeat. His duty as the CTO will be making sure the development of SaveMySeat continues to build and expand into real world use.
 Mr. Saeteurn is a Computer Science student at California State University East Bay. He has 7 years experience working in the Fin-tech industry driving the force of quality in software banking applications. 
 
+![Devin](https://i.imgur.com/Dv7GoLw.jpg)
+
 **Devin Baldwin** serves as CMO For SaveMySeat. His duty as the CMO is to make sure that the marketing of SaveMySeat continues to build and expand aspects of media and advertisement.
 Mr. Baldwin is a Computer Science student at California State University East Bay. He has over 5 years experience working in content creation and media. Utilizing his background in CS to innovate within the field of marketing.
 
