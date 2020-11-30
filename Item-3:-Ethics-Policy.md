@@ -33,7 +33,7 @@ Garrett Camp's expertise will be very helpful in our tech startup in where we us
 to the type of technology we would utilize in our app. His experience in developing a popular app that is very user friendly and connects many people together is something SaveMySeat would value. His knowledge about how to successfully run startups would also benefit our tech startup and why we chose him as a board member.
 
 
-**[Valerian Vincent](https://www.linkedin.com/in/valerianvincent/)** is the Global Director, Finance & Operations at OpenTable, Provider of online restaurant-reservation services. 
+**[Valerian Vincent](https://www.linkedin.com/in/valerianvincent/)** is the Finance Director at OpenTable, provider of online restaurant-reservation services. 
 Previously, Valerian has worked at Intercontinental Hotels Group as Director Of Finance and Business Support and Intercontinental Hotels Group as Manager Of Finance and Business Victoria Cluster Support. Valerian's educational background includes Masters from Rmit University.
 
 Valerian will be a great asset to have with SaveMySeat with his history of experience in the Finance industry. His most current role at OpenTable could provide a vital impact that align with our goals of this company. One idea with our company is that we are looking to create some prototypes with a budget. Valerian could assist with his proven experience.
