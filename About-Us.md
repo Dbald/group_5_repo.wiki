@@ -11,12 +11,15 @@
 ![Chan](https://i.imgur.com/Vi95xVXm.jpg)
 
 **Chan Saeteurn** serves as Chief Technology Officer (CTO) of SaveMySeat. 
+
 ![Devin](https://i.imgur.com/lQHND3rm.jpg)
 
 **Devin Baldwin** serves as Chief Management Officer (CMO) for SaveMySeat. 
+
 ![Shalom](https://i.imgur.com/eMoENjvm.jpg)
 
 **Shalom Rustom** serves as Chief Financial Officer (CFO) for SaveMySeat. 
+
 ![Max](https://i.imgur.com/bajEyYcm.png)
 
 **Maxwell Wu** is the Chief Operating Officer (COO) for SaveMySeat. 
