@@ -34,6 +34,9 @@ to the type of technology we would utilize in our app. His experience in develop
 
 
 **[Valerian Vincent](https://www.linkedin.com/in/valerianvincent/)** is the Global Director, Finance & Operations at OpenTable, Provider of online restaurant-reservation services. 
+Previously, Valerian has worked at Intercontinental Hotels Group as Director Of Finance and Business Support and Intercontinental Hotels Group as Manager Of Finance and Business Victoria Cluster Support. Valerian's educational background includes Masters from Rmit University.
+
+Valerian will be a great asset to have with SaveMySeat with his history of experience in the Finance industry. His most current role at OpenTable could provide a vital impact that align with our goals of this company. One idea with our company is that we are looking to create some prototypes with a budget. Valerian could assist with his proven experience.
 
 
 
