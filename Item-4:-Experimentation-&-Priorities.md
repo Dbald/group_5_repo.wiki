@@ -1,4 +1,4 @@
-**A. Experimentation**
+**Experimentation**
 
 **Increase percentage of usage and downloads of the app**
 
@@ -36,7 +36,7 @@ end of the two months, the 2 groups will give their honest evaluation of their a
 criticism will be noted by our development team and improvements will be made. 
 
 
-**B. Priorities**
+**Priorities**
 
 Our highest priority is increasing our usage and download percentage. Without the advertisements and exposure
 to everyone, our company may never leave the ground, thus preventing us from expanding and achieving our goals. 
