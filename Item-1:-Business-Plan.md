@@ -1,33 +1,6 @@
-**A. Company Name:** SaveMySeat 
+**Company Name:** SaveMySeat 
 
-**B. Long-Term Vision Statement**
-
-The goal of this application is to have a safe and ethical place for people to find seat availability in restaurants, coffee shops, fast food 
-places, etc. This idea was inspired by the popular app called Snapchat. There is a map function on the app where, if you give it permission, you can 
-see where your friends are in real-time. Using the concept, my team decided to work on an app for personal seating service. The purpose of this app 
-is to save customers the hassle of being disappointed by a full house and also allow them to reserve seats themselves to save not only their time 
-but also the staff's time.
-These 3 key questions listed below guided SaveMySeat's choices. These questions were essential to serve as touchstones to direct our company's 
-efforts:
-
-1. Why should we trust this startup?
-
-2. How will this startup continue to grow?
-
-3. How can we make it different from other companies similar to ours?
-
-
-
-**C. External Opportunities**
-
-Our platform can be used for a variety of different things, we will initially look to collaborating with food 
-delivery companies such as Uber Eats, Grubhub, and DoorDash. This will allow for quick and easy delivery from 
-our app, straight to your door. We're also interested in companies where our iBeacon technology would be 
-installed, we do plan to incorporate exclusive deals from those companies that would only be available to those 
-who purchase the premium version of our app. This will allow for sponsorship from those popular companies, which
-in turn will help us gain more recognition across the country.
-
-**D. Board Member Biography**
+**Board Member Biography**
 
 ![](https://media.discordapp.net/attachments/750511209098248282/778683024048914492/linkedin.JPG)
 
@@ -55,9 +28,35 @@ Ms. Rustom is a Computer Science student at California State University East Bay
 
 **Maxwell Wu** is the COO for SaveMySeat. He oversees the lower general operations of SaveMySeat in order to reach the company's production and vision goals. Mr. Wu currently studies Computer Science at California State University East Bay. His ability to understand the inner workings and big picture of the company allows him to efficiently guide others in completing SaveMySeat's goals. He provides the direction in which the company can work as one entity in order to effectively function.
 
-**E. Strategy**
 
-**OKRs:**
+**Long-Term Vision Statement**
+
+The goal of this application is to have a safe and ethical place for people to find seat availability in restaurants, coffee shops, fast food 
+places, etc. This idea was inspired by the popular app called Snapchat. There is a map function on the app where, if you give it permission, you can 
+see where your friends are in real-time. Using the concept, my team decided to work on an app for personal seating service. The purpose of this app 
+is to save customers the hassle of being disappointed by a full house and also allow them to reserve seats themselves to save not only their time 
+but also the staff's time.
+These 3 key questions listed below guided SaveMySeat's choices. These questions were essential to serve as touchstones to direct our company's 
+efforts:
+
+1. Why should we trust this startup?
+
+2. How will this startup continue to grow?
+
+3. How can we make it different from other companies similar to ours?
+
+
+
+**External Opportunities**
+
+Our platform can be used for a variety of different things, we will initially look to collaborating with food 
+delivery companies such as Uber Eats, Grubhub, and DoorDash. This will allow for quick and easy delivery from 
+our app, straight to your door. We're also interested in companies where our iBeacon technology would be 
+installed, we do plan to incorporate exclusive deals from those companies that would only be available to those 
+who purchase the premium version of our app. This will allow for sponsorship from those popular companies, which
+in turn will help us gain more recognition across the country.
+
+**Strategy**
 
 **Increase percentage of usage and downloads of the app (Year 2)**
 
@@ -118,6 +117,6 @@ You're not going to be withheld to just saving time at coffee shops, but also at
       
 
 
-**F. Slogan**
+**Slogan**
 
 We Serve To Help You Reserve
