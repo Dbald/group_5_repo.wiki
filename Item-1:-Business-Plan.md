@@ -1,5 +1,9 @@
 **Company Name:** SaveMySeat 
 
+**Slogan**
+
+_We Serve To Help You Reserve_
+
 **Board Member Biography**
 
 ![](https://media.discordapp.net/attachments/750511209098248282/778683024048914492/linkedin.JPG)
@@ -45,53 +49,6 @@ efforts:
 
 3. How can we make it different from other companies similar to ours?
 
-
-
-**External Opportunities**
-
-Our platform can be used for a variety of different things, we will initially look to collaborating with food 
-delivery companies such as Uber Eats, Grubhub, and DoorDash. This will allow for quick and easy delivery from 
-our app, straight to your door. We're also interested in companies where our iBeacon technology would be 
-installed, we do plan to incorporate exclusive deals from those companies that would only be available to those 
-who purchase the premium version of our app. This will allow for sponsorship from those popular companies, which
-in turn will help us gain more recognition across the country.
-
-**Strategy**
-
-**Increase percentage of usage and downloads of the app (Year 2)**
-
-     -Gain 5,000 new followers on Instagram and Twitter
-
-     -Increase user reviews by 30%
-
-     -Actively post on social media 7 days a week, 3-5 posts a day
-
-     -Reach the top 5 most downloaded apps on the App Store
-
-**Expand Internationally (Year 3)**
-
-     -Expand to 5 different countries
-
-     -Hire a marketing of 5 members
-
-     -Partner with 2 popular companies in each country that we expand into
-
-**Develop a premium version of the app itself (Year 4)**
-
-     -Add 3 new features to the app that are only available on the premium version of the app
-
-          1) Be able to place orders through the SaveMySeat app
-          
-          2) The user would be eligible for exclusive deals ONLY done through the app
-
-          3) Gain points to gain even better deals (from participating locations)
-
-     -Increase app functionality by 25%
-
-          - Make the GUI a lot easier to use
-          
-          - Make app design sleeker
-
 **How will we be different from other companies similar to ours:**
 
 We will be the first company to handle coffee shops, libraries, restaurants, fast food places, and movie 
@@ -111,12 +68,49 @@ As small startups, we both have similar goals in mind. Striving to make everyday
 make lines almost obsolete. The SaveMySeat app is going to be able to do what 'Croissant' does, plus more. 
 You're not going to be withheld to just saving time at coffee shops, but also at restaurants and movie theaters.
 
-[Here's a link about _Croissant_](https://techcrunch.com/2015/05/03/croissant-lets-you-reserve-a-seat-at-a-co-working-space-or-coffee-shop-using-ibeacons/) 
+[Here's a link about _Croissant_](https://techcrunch.com/2015/05/03/croissant-lets-you-reserve-a-seat-at-a-co-working-space-or-coffee-shop-using-ibeacons/)
+
+**Strategy**
+
+**Increase percentage of usage and downloads of the app (Year 2)**
+
+     -Gain 5,000 new followers on Instagram and Twitter
+
+     -Increase user reviews by 30%
+
+     -Actively post on social media 7 days a week, 3-5 posts a day
+
+     -Reach the top 5 most downloaded apps on the App Store
+
+     -Increase app functionality by 25%
+
+          - Make the GUI a lot easier to use
+          
+          - Make app design sleeker
+
+**Develop a premium version of the app itself (Year 3)**
+
+     -Add 3 new features to the app that are only available on the premium version of the app
+
+          1) Be able to place orders through the SaveMySeat app
+          
+          2) The user would be eligible for exclusive deals ONLY done through the app
+
+          3) Gain points to gain even better deals (from participating locations)
 
      
-      
 
+**Expand Internationally (Year 4)**
 
-**Slogan**
+     -Expand to 5 different countries
 
-We Serve To Help You Reserve
+     -Partner with 2 popular companies in each country that we expand into
+
+**External Opportunities**
+
+Our platform can be used for a variety of different things, we will initially look to collaborating with food 
+delivery companies such as Uber Eats, Grubhub, and DoorDash. This will allow for quick and easy delivery from 
+our app, straight to your door. We're also interested in companies where our iBeacon technology would be 
+installed, we do plan to incorporate exclusive deals from those companies that would only be available to those 
+who purchase the premium version of our app. This will allow for sponsorship from those popular companies, which
+in turn will help us gain more recognition across the country.
