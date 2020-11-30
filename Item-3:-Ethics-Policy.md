@@ -10,6 +10,10 @@ TRANSPARENCY AND CONTROL:
 
 We're anchored and guided by humility and determination. We realize that location information is some of the most sensitive data out there. That is why customers have to be in charge. We believe that smartphone applications that wish to gather location information need to seek approval in plain English from users, and that authorization should not be buried under terms and conditions that only a few people understand. ⠀
 
+PRIVACY:
+
+We respect our users' privacy of their personal information and location. We set forward specific boundaries of what information we can reasonably use. In the case we require a users' information we will be transparent in its usage to make sure we are not violating any customer's privacy. We make the personal safety and trust of all people who use our service an important concern.
+
 ***
 **Board Members**
 
