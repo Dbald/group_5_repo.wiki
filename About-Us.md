@@ -2,7 +2,7 @@
 
 **SaveMySeat** is an app-based service that helps its users reserve seats in their favorite restaurants, coffee shops, movie theaters, and many more.
 
-**Board Member**
+**Board Members**
 
 ![](https://media.discordapp.net/attachments/750511209098248282/778683024048914492/linkedin.JPG)
 
